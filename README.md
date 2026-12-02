@@ -1,14 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Venkata%20Kiran&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Python%20Backend%20%7C%20AI%20%26%20LLM%20Applications&descAlignY=58&descSize=17" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=190&amp;section=header&amp;text=Venkata%20Kiran&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=36&amp;animation=fadeIn&amp;desc=Python%20Backend%20%7C%20AI%20%26%20LLM%20Applications&amp;descAlignY=58&amp;descSize=17" alt="Venkata Kiran — Python Backend and AI/LLM Applications" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;Building+APIs+and+reliable+systems;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Learning+by+building+%F0%9F%9A%80" alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Python+Backend+Developer;Building+APIs+and+reliable+systems;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Learning+by+building+%F0%9F%9A%80" alt="Animated typing introduction" />
 </a>
 
 <p>
-  <a href="https://github.com/2400031712Venkatakiran"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-  <a href="https://github.com/2400031712Venkatakiran?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=github" alt="Explore projects" /></a>
+  <a href="https://github.com/2400031712Venkatakiran"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&amp;logo=github" alt="GitHub profile" /></a>
+  <a href="https://github.com/2400031712Venkatakiran?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&amp;logo=github" alt="Explore projects" /></a>
 </p>
 
 </div>
@@ -39,9 +39,9 @@ I'm a B.Tech student focused on **Python backend development and AI/LLM applicat
 
 **AI & LLM**
 
-<img src="https://img.shields.io/badge/LLM%20Applications-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM applications" />
+<img src="https://img.shields.io/badge/LLM%20Applications-412991?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="LLM applications" />
 <img src="https://img.shields.io/badge/RAG-6D5AE6?style=for-the-badge" alt="RAG" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
 <img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=for-the-badge" alt="ChromaDB" />
 <img src="https://img.shields.io/badge/Hybrid%20Search-00897B?style=for-the-badge" alt="Hybrid search" />
 <img src="https://img.shields.io/badge/Reranking-795548?style=for-the-badge" alt="Reranking" />
@@ -69,13 +69,15 @@ I'm a B.Tech student focused on **Python backend development and AI/LLM applicat
 ## 📫 Find Me
 
 <p align="center">
-  <a href="https://github.com/2400031712Venkatakiran"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/2400031712Venkatakiran"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/venkatakiran-tumma-77aa54313/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/kl2400031712/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
 </p>
 
 <div align="center">
 
 ### ✨ Build. Learn. Improve. Repeat.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=110&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2C5364,50:203A43,100:0F2027&amp;height=110&amp;section=footer&amp;animation=fadeIn" alt="Decorative animated footer wave" />
 
 </div>
