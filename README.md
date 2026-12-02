@@ -19,12 +19,7 @@
 
 AI & Backend Developer focused on **building scalable backend systems and data-driven AI applications**, especially LLM-powered applications and Retrieval-Augmented Generation (RAG).
 
-- 🐍 Building APIs and backend services with **Python, FastAPI, Flask, and SQLAlchemy**
-- 🧠 Exploring **LLM applications, prompt engineering, embeddings, and vector databases**
-- 🔍 Working with **RAG pipelines, dense retrieval, BM25, hybrid search, reranking, and evaluation**
-- ⚙️ Learning production backend patterns: **JWT authentication, migrations, caching, rate limiting, retries, and background jobs**
-- 🐳 Building and managing development environments with **Docker, PostgreSQL, and Redis**
-- 🎯 Interested in **Backend Engineering, AI Engineering, and reliable software systems**
+
 
 <p align="center">
   <em>Building practical systems, understanding the engineering behind them, and improving one commit at a time.</em>
@@ -77,13 +72,7 @@ AI & Backend Developer focused on **building scalable backend systems and data-d
   <img src="https://img.shields.io/badge/RAG%20Evaluation-455A64?style=for-the-badge" alt="RAG evaluation" />
 </p>
 
-### Data & analysis
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-</p>
 
 ## Featured projects
 
