@@ -1,59 +1,66 @@
 <div align="center">
 
-# 👋 Hi, I'm Venkatakiran
+# 👋 Hey, I'm Venkatakiran
 
-### Backend Developer · AI/LLM Enthusiast
+### 🐍 Python Backend Development · 🤖 AI & LLM Applications
 
-Building practical software, learning system design, and exploring AI-powered applications.
+I enjoy building backend systems, designing APIs, working with databases, and exploring how to make AI applications more useful and reliable.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/2400031712Venkatakiran)
-[![Repositories](https://img.shields.io/badge/Explore-My%20Projects-2ea44f?style=for-the-badge&logo=github)](https://github.com/2400031712Venkatakiran?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-2400031712Venkatakiran-181717?style=for-the-badge&logo=github)](https://github.com/2400031712Venkatakiran)
+[![Repositories](https://img.shields.io/badge/Explore-Projects-2563EB?style=for-the-badge&logo=github)](https://github.com/2400031712Venkatakiran?tab=repositories)
 
 </div>
 
 ---
 
-### 🧰 Tech Stack
+## ⚙️ What I Work With
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Backend & Languages**
 
-**Backend & Databases**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+**Databases & Infrastructure**
 
-**Tools & Technologies**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+**AI & Retrieval**
 
-### 🚀 Selected Projects
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6D5AE6?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge)
 
-| Project | Description |
+</div>
+
+## 🚀 Projects
+
+| Project | Focus |
 |:--|:--|
-| [**ChangelogAnalyzer**](https://github.com/2400031712Venkatakiran/ChangelogAnalyzer) | A project focused on analyzing software changelogs. |
-| [**Bankingsystemapi**](https://github.com/2400031712Venkatakiran/Bankingsystemapi) | Backend API development and banking workflows. |
-| [**Ecommerce-backend**](https://github.com/2400031712Venkatakiran/Ecommerce-backend) | Backend concepts for an e-commerce application. |
+| [**AI Cost & Usage Management Platform**](https://github.com/2400031712Venkatakiran/ai-cost-platform) | AI gateway, usage tracking, budgets, and provider management · *Private / in progress* |
+| [**RAG Assistant**](https://github.com/2400031712Venkatakiran/rag-research-assistant) | Document retrieval, embeddings, and retrieval optimization · *Private / in progress* |
+| [**Bankingsystemapi**](https://github.com/2400031712Venkatakiran/Bankingsystemapi) | Backend API and database-driven application |
+| [**Ecommerce-backend**](https://github.com/2400031712Venkatakiran/Ecommerce-backend) | E-commerce backend concepts and API development |
 
-### 🌱 Currently Exploring
+## 🧠 Currently Exploring
 
-- Backend architecture, API reliability, and system design
-- RAG pipelines, embeddings, and LLM application development
+- Designing reliable APIs and maintainable backend architectures
+- Authentication, rate limiting, caching, and background processing
+- RAG optimization: hybrid search, reranking, and retrieval evaluation
+- Building and evaluating practical LLM-powered applications
 
 ---
 
 <div align="center">
 
-**💬 Always learning. Always building.**
+### 💻 Build. Learn. Improve. Repeat.
 
-[![GitHub followers](https://img.shields.io/github/followers/2400031712Venkatakiran?label=Followers&style=social)](https://github.com/2400031712Venkatakiran)
+*Thanks for stopping by!*
 
 </div>
