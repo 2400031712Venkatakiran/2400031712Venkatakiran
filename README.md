@@ -6,7 +6,9 @@
 
 <p align="center">
 
-**Venkata Kiran** · 🐍 Python Backend Developer · 🤖 AI & LLM Applications
+**Venkata Kiran**
+
+🐍 Python Backend Developer · ⚡ FastAPI · 🤖 AI & LLM Applications
 
 </p>
 
@@ -21,6 +23,7 @@ Currently, I'm strengthening my skills in backend architecture, API reliability,
 ### Backend Development
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-222222?style=for-the-badge&logo=flask&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
