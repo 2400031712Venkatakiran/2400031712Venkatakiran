@@ -19,16 +19,7 @@
 
 ## About me
 
-I'm a **B.Tech student focused on backend engineering and applied AI**. I enjoy designing APIs, building data-driven applications, and understanding how reliable AI systems work behind the scenes.
 
-- 🐍 Building backend applications with **Python, FastAPI, Flask, and SQLAlchemy**
-- ⚙️ Learning production patterns: **authentication, database design, migrations, caching, rate limiting, and background jobs**
-- 🤖 Exploring **LLMs, prompt engineering, embeddings, and Retrieval-Augmented Generation (RAG)**
-- 🔎 Experimenting with **dense retrieval, BM25, hybrid search, reranking, and retrieval evaluation**
-- 🐳 Using **Docker, Git, and PostgreSQL** to build and manage projects
-- 🎯 Interested in **Backend Engineering, AI Engineering, and Software Development**
-
-> git commit -m "learning, building, improving — one commit at a time"
 
 ## Tech stack & concepts
 
@@ -70,13 +61,7 @@ I'm a **B.Tech student focused on backend engineering and applied AI**. I enjoy 
   <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini API" />
 </p>
 
-### Data & analysis
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-</p>
 
 ## Featured projects
 
