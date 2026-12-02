@@ -1,12 +1,14 @@
 ## Profile
 
 <p align="center">
-  <img src="assets/profile-hero.svg" alt="Venkata Kiran — Python Backend Developer" width="100%" />
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=2400031712venkatakiran"><img src="https://www.gitskins.com/api/section/hero?username=2400031712venkatakiran&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221264780%3Fv%3D4" alt="Venkata Kiran profile banner" /></a>
 </p>
 
 <p align="center">
 
 **Venkata Kiran**
+
+🐍 Python Backend Developer · ⚡ FastAPI · 🤖 AI & LLM Applications
 
 </p>
 
