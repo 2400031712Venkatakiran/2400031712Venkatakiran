@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=190&amp;section=header&amp;text=Venkata%20Kiran&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=36&amp;animation=fadeIn&amp;desc=Python%20Backend%20%7C%20AI%20%26%20LLM%20Applications&amp;descAlignY=58&amp;descSize=17" alt="Venkata Kiran — Python Backend and AI/LLM Applications" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F2027,50:203A43,100:2C5364&amp;height=190&amp;section=header&amp;text=Venkata%20Kiran&amp;fontSize=48&amp;fontColor=ffffff&amp;fontAlignY=36&amp;animation=fadeIn" alt="Venkata Kiran" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Python+Backend+Developer;Building+APIs+and+reliable+systems;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Learning+by+building+%F0%9F%9A%80" alt="Animated typing introduction" />
