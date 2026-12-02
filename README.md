@@ -1,33 +1,24 @@
-# Hi, I'm Venkatakiran 👋
+# Venkatakiran
 
-I'm a B.Tech student interested in **backend engineering, software development, and practical AI applications**. I enjoy learning by building projects and understanding how systems work end to end.
+B.Tech student focused on **backend engineering** and **AI applications**.
 
-- 🔭 Currently building backend systems and exploring LLM applications
-- 🌱 Learning more about API design, databases, system reliability, and retrieval-augmented generation
-- 💡 Interested in software engineering internships and opportunities to contribute to real-world projects
-- 📫 Explore my repositories below or connect with me on [GitHub](https://github.com/2400031712Venkatakiran)
+I build projects to understand how software works in practice, from APIs and databases to LLM-powered systems.
 
-## Technical interests
+### Tech
 
-- **Languages:** Python, Java, JavaScript, SQL
-- **Backend:** FastAPI, Flask, REST APIs, SQLAlchemy
-- **Databases:** PostgreSQL, MySQL, SQLite, MongoDB
-- **AI / LLM:** RAG, embeddings, vector search, prompt engineering, retrieval evaluation
-- **Tools:** Git, GitHub, Docker, Docker Compose
+Python · Java · JavaScript · SQL  
+FastAPI · Flask · REST APIs · SQLAlchemy  
+PostgreSQL · MySQL · MongoDB  
+Git · Docker
 
-## Selected projects
+### Selected work
 
-- **[ChangelogAnalyzer](https://github.com/2400031712Venkatakiran/ChangelogAnalyzer)** — Explore my software project work.
-- **[Bankingsystemapi](https://github.com/2400031712Venkatakiran/Bankingsystemapi)** — A banking API project.
-- **[Ecommerce-backend](https://github.com/2400031712Venkatakiran/Ecommerce-backend)** — Backend project exploring e-commerce functionality.
-- **[landing_page](https://github.com/2400031712Venkatakiran/landing_page)** — A frontend landing-page project.
+- [ChangelogAnalyzer](https://github.com/2400031712Venkatakiran/ChangelogAnalyzer)
+- [Bankingsystemapi](https://github.com/2400031712Venkatakiran/Bankingsystemapi)
+- [Ecommerce-backend](https://github.com/2400031712Venkatakiran/Ecommerce-backend)
 
-## Currently exploring
+### Currently learning
 
-- Building reliable backend services with authentication, usage tracking, budgets, and rate limiting
-- Designing and evaluating RAG pipelines with dense, keyword, and hybrid retrieval
-- Improving software engineering fundamentals through hands-on projects
+Backend system design, API reliability, and RAG/LLM application development.
 
----
-
-Thanks for visiting my profile!
+[Repositories](https://github.com/2400031712Venkatakiran?tab=repositories) · [GitHub](https://github.com/2400031712Venkatakiran)
